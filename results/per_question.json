@@ -1,0 +1,8966 @@
+[
+  {
+    "id": "Q02",
+    "method": "lexical_bfs",
+    "kind": "A",
+    "query": "liver qi affecting stomach",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "肝气犯胃证",
+    "entity": "肝气犯胃证",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q03",
+    "method": "lexical_bfs",
+    "kind": "A",
+    "query": "stomach blood stasis",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "瘀血停胃证",
+    "entity": "瘀血停胃证",
+    "pred": [
+      "失笑散合丹参饮",
+      "柴胡疏肝散"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q06",
+    "method": "lexical_bfs",
+    "kind": "A",
+    "query": "spleen qi weakness",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "脾气虚证",
+    "entity": "脾气虚证",
+    "pred": [
+      "四君子汤",
+      "良附丸"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q07",
+    "method": "lexical_bfs",
+    "kind": "A",
+    "query": "stomach food stagnation",
+    "gold": [
+      "保和丸"
+    ],
+    "entity_gold": "食滞胃脘证",
+    "entity": "胃阴不足证",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q10",
+    "method": "lexical_bfs",
+    "kind": "A",
+    "query": "cold invasion of stomach",
+    "gold": [
+      "良附丸"
+    ],
+    "entity_gold": "寒邪客胃证",
+    "entity": "寒邪客胃证",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q13",
+    "method": "lexical_bfs",
+    "kind": "B",
+    "query": "greasy white coating",
+    "gold": [
+      "散寒化湿"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q19",
+    "method": "lexical_bfs",
+    "kind": "B",
+    "query": "cold stomach pain",
+    "gold": [
+      "温中健脾"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "痛有定处",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q20",
+    "method": "lexical_bfs",
+    "kind": "B",
+    "query": "easily irritable",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "乏力倦怠",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q21",
+    "method": "lexical_bfs",
+    "kind": "B",
+    "query": "repeated sighing",
+    "gold": [
+      "疏肝和胃"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "温中健脾"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q25",
+    "method": "lexical_bfs",
+    "kind": "B",
+    "query": "dry retching hiccups",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q26",
+    "method": "lexical_bfs",
+    "kind": "B",
+    "query": "incomplete evacuation",
+    "gold": [
+      "清热化湿"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "乏力倦怠",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q27",
+    "method": "lexical_bfs",
+    "kind": "B",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "化瘀通络"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "痛有定处",
+    "pred": [
+      "健脾益气"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q28",
+    "method": "lexical_bfs",
+    "kind": "B",
+    "query": "bitter mouth taste",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q29",
+    "method": "lexical_bfs",
+    "kind": "B",
+    "query": "tiredness fatigue",
+    "gold": [
+      "健脾益气"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q30",
+    "method": "lexical_bfs",
+    "kind": "B",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "乏力倦怠",
+    "pred": [
+      "养阴益胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q36",
+    "method": "lexical_bfs",
+    "kind": "C",
+    "query": "easily irritable",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "乏力倦怠",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q37",
+    "method": "lexical_bfs",
+    "kind": "C",
+    "query": "cold stomach pain",
+    "gold": [
+      "理中丸"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "痛有定处",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q38",
+    "method": "lexical_bfs",
+    "kind": "C",
+    "query": "greasy white coating",
+    "gold": [
+      "胃苓汤"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q40",
+    "method": "lexical_bfs",
+    "kind": "C",
+    "query": "incomplete evacuation",
+    "gold": [
+      "半夏泻心汤"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "乏力倦怠",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q41",
+    "method": "lexical_bfs",
+    "kind": "C",
+    "query": "tiredness fatigue",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q46",
+    "method": "lexical_bfs",
+    "kind": "C",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "乏力倦怠",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q48",
+    "method": "lexical_bfs",
+    "kind": "C",
+    "query": "bitter mouth taste",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q49",
+    "method": "lexical_bfs",
+    "kind": "C",
+    "query": "repeated sighing",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q51",
+    "method": "lexical_bfs",
+    "kind": "C",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "痛有定处",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q53",
+    "method": "lexical_bfs",
+    "kind": "C",
+    "query": "dry retching hiccups",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q55",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "dry ginger root",
+    "gold": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "干姜",
+    "entity": "丹参",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q58",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "flying squirrel excrement",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "五灵脂",
+    "entity": "丹参",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q61",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "adenophora",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "沙参",
+    "entity": "丹参",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q62",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "medicated fermented leaven",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "神曲",
+    "entity": "丹参",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q64",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "tangerine peel",
+    "gold": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "陈皮",
+    "entity": "丹参",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q66",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "alisma root",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证"
+    ],
+    "entity_gold": "泽泻",
+    "entity": "丹参",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q69",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "fritillary bulb",
+    "gold": [
+      "肝胃郁热证"
+    ],
+    "entity_gold": "浙贝母",
+    "entity": "丹参",
+    "pred": [
+      "肝气犯胃证"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q73",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "jujube",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "大枣",
+    "entity": "丹参",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q74",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "coptis root",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄连",
+    "entity": "丹参",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q76",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "forsythia",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "连翘",
+    "entity": "丹参",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q77",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "bupleurum",
+    "gold": [
+      "肝气犯胃证"
+    ],
+    "entity_gold": "柴胡",
+    "entity": "丹参",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q81",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "scutellaria",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄芩",
+    "entity": "丹参",
+    "pred": [
+      "寒湿困脾证"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q82",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "sugar crystal",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "冰糖",
+    "entity": "丹参",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q84",
+    "method": "lexical_bfs",
+    "kind": "D",
+    "query": "hawthorn",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "山楂",
+    "entity": "丹参",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 0,
+    "r3": 0,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q85",
+    "method": "lexical_bfs",
+    "kind": "E",
+    "query": "remove dampness",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证",
+      "脾气虚证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "利湿",
+    "entity": "利湿",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q87",
+    "method": "lexical_bfs",
+    "kind": "E",
+    "query": "spleen strengthening",
+    "gold": [
+      "寒湿困脾证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "健脾",
+    "entity": "健脾",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q92",
+    "method": "lexical_bfs",
+    "kind": "E",
+    "query": "dampness drying",
+    "gold": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "燥湿",
+    "entity": "利湿",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q94",
+    "method": "lexical_bfs",
+    "kind": "E",
+    "query": "warming middle",
+    "gold": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "温中",
+    "entity": "和中",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 15,
+    "injected": false
+  },
+  {
+    "id": "Q95",
+    "method": "lexical_bfs",
+    "kind": "E",
+    "query": "transforming dampness",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "化湿",
+    "entity": "利湿",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q96",
+    "method": "lexical_bfs",
+    "kind": "E",
+    "query": "yin nourishing",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "养阴",
+    "entity": "养阴",
+    "pred": [
+      "肝气犯胃证"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q97",
+    "method": "lexical_bfs",
+    "kind": "E",
+    "query": "middle harmonization",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "和中",
+    "entity": "和中",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 15,
+    "injected": false
+  },
+  {
+    "id": "Q02",
+    "method": "glossary_bfs",
+    "kind": "A",
+    "query": "liver qi affecting stomach",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "肝气犯胃证",
+    "entity": "肝气犯胃证",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q03",
+    "method": "glossary_bfs",
+    "kind": "A",
+    "query": "stomach blood stasis",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "瘀血停胃证",
+    "entity": "瘀血停胃证",
+    "pred": [
+      "失笑散合丹参饮",
+      "柴胡疏肝散"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q06",
+    "method": "glossary_bfs",
+    "kind": "A",
+    "query": "spleen qi weakness",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "脾气虚证",
+    "entity": "脾气虚证",
+    "pred": [
+      "四君子汤",
+      "良附丸"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q07",
+    "method": "glossary_bfs",
+    "kind": "A",
+    "query": "stomach food stagnation",
+    "gold": [
+      "保和丸"
+    ],
+    "entity_gold": "食滞胃脘证",
+    "entity": "食滞胃脘证",
+    "pred": [
+      "保和丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q10",
+    "method": "glossary_bfs",
+    "kind": "A",
+    "query": "cold invasion of stomach",
+    "gold": [
+      "良附丸"
+    ],
+    "entity_gold": "寒邪客胃证",
+    "entity": "寒邪客胃证",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q13",
+    "method": "glossary_bfs",
+    "kind": "B",
+    "query": "greasy white coating",
+    "gold": [
+      "散寒化湿"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q19",
+    "method": "glossary_bfs",
+    "kind": "B",
+    "query": "cold stomach pain",
+    "gold": [
+      "温中健脾"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q20",
+    "method": "glossary_bfs",
+    "kind": "B",
+    "query": "easily irritable",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q21",
+    "method": "glossary_bfs",
+    "kind": "B",
+    "query": "repeated sighing",
+    "gold": [
+      "疏肝和胃"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "温中健脾"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q25",
+    "method": "glossary_bfs",
+    "kind": "B",
+    "query": "dry retching hiccups",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q26",
+    "method": "glossary_bfs",
+    "kind": "B",
+    "query": "incomplete evacuation",
+    "gold": [
+      "清热化湿"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q27",
+    "method": "glossary_bfs",
+    "kind": "B",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "化瘀通络"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "健脾益气"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q28",
+    "method": "glossary_bfs",
+    "kind": "B",
+    "query": "bitter mouth taste",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q29",
+    "method": "glossary_bfs",
+    "kind": "B",
+    "query": "tiredness fatigue",
+    "gold": [
+      "健脾益气"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q30",
+    "method": "glossary_bfs",
+    "kind": "B",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "养阴益胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q36",
+    "method": "glossary_bfs",
+    "kind": "C",
+    "query": "easily irritable",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q37",
+    "method": "glossary_bfs",
+    "kind": "C",
+    "query": "cold stomach pain",
+    "gold": [
+      "理中丸"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q38",
+    "method": "glossary_bfs",
+    "kind": "C",
+    "query": "greasy white coating",
+    "gold": [
+      "胃苓汤"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q40",
+    "method": "glossary_bfs",
+    "kind": "C",
+    "query": "incomplete evacuation",
+    "gold": [
+      "半夏泻心汤"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q41",
+    "method": "glossary_bfs",
+    "kind": "C",
+    "query": "tiredness fatigue",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q46",
+    "method": "glossary_bfs",
+    "kind": "C",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q48",
+    "method": "glossary_bfs",
+    "kind": "C",
+    "query": "bitter mouth taste",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q49",
+    "method": "glossary_bfs",
+    "kind": "C",
+    "query": "repeated sighing",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q51",
+    "method": "glossary_bfs",
+    "kind": "C",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q53",
+    "method": "glossary_bfs",
+    "kind": "C",
+    "query": "dry retching hiccups",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q55",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "dry ginger root",
+    "gold": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "干姜",
+    "entity": "干姜",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q58",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "flying squirrel excrement",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "五灵脂",
+    "entity": "五灵脂",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q61",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "adenophora",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "沙参",
+    "entity": "沙参",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q62",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "medicated fermented leaven",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "神曲",
+    "entity": "神曲",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q64",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "tangerine peel",
+    "gold": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "陈皮",
+    "entity": "陈皮",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q66",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "alisma root",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证"
+    ],
+    "entity_gold": "泽泻",
+    "entity": "泽泻",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q69",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "fritillary bulb",
+    "gold": [
+      "肝胃郁热证"
+    ],
+    "entity_gold": "浙贝母",
+    "entity": "浙贝母",
+    "pred": [
+      "肝气犯胃证"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q73",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "jujube",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "大枣",
+    "entity": "大枣",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q74",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "coptis root",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄连",
+    "entity": "黄连",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q76",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "forsythia",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "连翘",
+    "entity": "连翘",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q77",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "bupleurum",
+    "gold": [
+      "肝气犯胃证"
+    ],
+    "entity_gold": "柴胡",
+    "entity": "柴胡",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q81",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "scutellaria",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄芩",
+    "entity": "黄芩",
+    "pred": [
+      "寒湿困脾证"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q82",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "sugar crystal",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "冰糖",
+    "entity": "冰糖",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 15,
+    "injected": false
+  },
+  {
+    "id": "Q84",
+    "method": "glossary_bfs",
+    "kind": "D",
+    "query": "hawthorn",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "山楂",
+    "entity": "山楂",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q85",
+    "method": "glossary_bfs",
+    "kind": "E",
+    "query": "remove dampness",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证",
+      "脾气虚证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "利湿",
+    "entity": "燥湿",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q87",
+    "method": "glossary_bfs",
+    "kind": "E",
+    "query": "spleen strengthening",
+    "gold": [
+      "寒湿困脾证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "健脾",
+    "entity": "健脾",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q92",
+    "method": "glossary_bfs",
+    "kind": "E",
+    "query": "dampness drying",
+    "gold": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "燥湿",
+    "entity": "燥湿",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q94",
+    "method": "glossary_bfs",
+    "kind": "E",
+    "query": "warming middle",
+    "gold": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "温中",
+    "entity": "温中",
+    "pred": [],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "coverage": 0,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q95",
+    "method": "glossary_bfs",
+    "kind": "E",
+    "query": "transforming dampness",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "化湿",
+    "entity": "化湿",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 14,
+    "injected": false
+  },
+  {
+    "id": "Q96",
+    "method": "glossary_bfs",
+    "kind": "E",
+    "query": "yin nourishing",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "养阴",
+    "entity": "养阴",
+    "pred": [
+      "肝气犯胃证"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q97",
+    "method": "glossary_bfs",
+    "kind": "E",
+    "query": "middle harmonization",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "和中",
+    "entity": "和中",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 15,
+    "injected": false
+  },
+  {
+    "id": "Q02",
+    "method": "calibrated_astar",
+    "kind": "A",
+    "query": "liver qi affecting stomach",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "肝气犯胃证",
+    "entity": "肝气犯胃证",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q03",
+    "method": "calibrated_astar",
+    "kind": "A",
+    "query": "stomach blood stasis",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "瘀血停胃证",
+    "entity": "瘀血停胃证",
+    "pred": [
+      "失笑散合丹参饮",
+      "柴胡疏肝散"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q06",
+    "method": "calibrated_astar",
+    "kind": "A",
+    "query": "spleen qi weakness",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "脾气虚证",
+    "entity": "脾气虚证",
+    "pred": [
+      "四君子汤",
+      "良附丸"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q07",
+    "method": "calibrated_astar",
+    "kind": "A",
+    "query": "stomach food stagnation",
+    "gold": [
+      "保和丸"
+    ],
+    "entity_gold": "食滞胃脘证",
+    "entity": "食滞胃脘证",
+    "pred": [
+      "保和丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q10",
+    "method": "calibrated_astar",
+    "kind": "A",
+    "query": "cold invasion of stomach",
+    "gold": [
+      "良附丸"
+    ],
+    "entity_gold": "寒邪客胃证",
+    "entity": "寒邪客胃证",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q13",
+    "method": "calibrated_astar",
+    "kind": "B",
+    "query": "greasy white coating",
+    "gold": [
+      "散寒化湿"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [
+      "散寒化湿"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q19",
+    "method": "calibrated_astar",
+    "kind": "B",
+    "query": "cold stomach pain",
+    "gold": [
+      "温中健脾"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [
+      "温胃散寒"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q20",
+    "method": "calibrated_astar",
+    "kind": "B",
+    "query": "easily irritable",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "清肝泻胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q21",
+    "method": "calibrated_astar",
+    "kind": "B",
+    "query": "repeated sighing",
+    "gold": [
+      "疏肝和胃"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "温中健脾",
+      "疏肝和胃"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q25",
+    "method": "calibrated_astar",
+    "kind": "B",
+    "query": "dry retching hiccups",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [
+      "养阴益胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q26",
+    "method": "calibrated_astar",
+    "kind": "B",
+    "query": "incomplete evacuation",
+    "gold": [
+      "清热化湿"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [
+      "清热化湿"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q27",
+    "method": "calibrated_astar",
+    "kind": "B",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "化瘀通络"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "健脾益气",
+      "化瘀通络"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q28",
+    "method": "calibrated_astar",
+    "kind": "B",
+    "query": "bitter mouth taste",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "清肝泻胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q29",
+    "method": "calibrated_astar",
+    "kind": "B",
+    "query": "tiredness fatigue",
+    "gold": [
+      "健脾益气"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [
+      "健脾益气"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q30",
+    "method": "calibrated_astar",
+    "kind": "B",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "养阴益胃",
+      "化瘀通络"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q36",
+    "method": "calibrated_astar",
+    "kind": "C",
+    "query": "easily irritable",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "化肝煎",
+      "失笑散合丹参饮"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q37",
+    "method": "calibrated_astar",
+    "kind": "C",
+    "query": "cold stomach pain",
+    "gold": [
+      "理中丸"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q38",
+    "method": "calibrated_astar",
+    "kind": "C",
+    "query": "greasy white coating",
+    "gold": [
+      "胃苓汤"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [
+      "胃苓汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q40",
+    "method": "calibrated_astar",
+    "kind": "C",
+    "query": "incomplete evacuation",
+    "gold": [
+      "半夏泻心汤"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [
+      "半夏泻心汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q41",
+    "method": "calibrated_astar",
+    "kind": "C",
+    "query": "tiredness fatigue",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q46",
+    "method": "calibrated_astar",
+    "kind": "C",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q48",
+    "method": "calibrated_astar",
+    "kind": "C",
+    "query": "bitter mouth taste",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "化肝煎",
+      "失笑散合丹参饮"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q49",
+    "method": "calibrated_astar",
+    "kind": "C",
+    "query": "repeated sighing",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q51",
+    "method": "calibrated_astar",
+    "kind": "C",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "失笑散合丹参饮",
+      "胃苓汤"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q53",
+    "method": "calibrated_astar",
+    "kind": "C",
+    "query": "dry retching hiccups",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q55",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "dry ginger root",
+    "gold": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "干姜",
+    "entity": "干姜",
+    "pred": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 2,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q58",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "flying squirrel excrement",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "五灵脂",
+    "entity": "五灵脂",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q61",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "adenophora",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "沙参",
+    "entity": "沙参",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q62",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "medicated fermented leaven",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "神曲",
+    "entity": "神曲",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q64",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "tangerine peel",
+    "gold": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "陈皮",
+    "entity": "陈皮",
+    "pred": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 4,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q66",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "alisma root",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证"
+    ],
+    "entity_gold": "泽泻",
+    "entity": "泽泻",
+    "pred": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证"
+    ],
+    "exact": 0,
+    "f1": 0.8,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 3,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q69",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "fritillary bulb",
+    "gold": [
+      "肝胃郁热证"
+    ],
+    "entity_gold": "浙贝母",
+    "entity": "浙贝母",
+    "pred": [
+      "肝气犯胃证",
+      "肝胃郁热证"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q73",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "jujube",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "大枣",
+    "entity": "大枣",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q74",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "coptis root",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄连",
+    "entity": "黄连",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q76",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "forsythia",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "连翘",
+    "entity": "连翘",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q77",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "bupleurum",
+    "gold": [
+      "肝气犯胃证"
+    ],
+    "entity_gold": "柴胡",
+    "entity": "柴胡",
+    "pred": [
+      "肝气犯胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q81",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "scutellaria",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄芩",
+    "entity": "黄芩",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q82",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "sugar crystal",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "冰糖",
+    "entity": "冰糖",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 15,
+    "injected": false
+  },
+  {
+    "id": "Q84",
+    "method": "calibrated_astar",
+    "kind": "D",
+    "query": "hawthorn",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "山楂",
+    "entity": "山楂",
+    "pred": [
+      "寒湿困脾证",
+      "食滞胃脘证"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q85",
+    "method": "calibrated_astar",
+    "kind": "E",
+    "query": "remove dampness",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证",
+      "脾气虚证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "利湿",
+    "entity": "燥湿",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "exact": 0,
+    "f1": 0.5714285714285714,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q87",
+    "method": "calibrated_astar",
+    "kind": "E",
+    "query": "spleen strengthening",
+    "gold": [
+      "寒湿困脾证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "健脾",
+    "entity": "健脾",
+    "pred": [
+      "寒湿困脾证",
+      "胃阴不足证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "exact": 0,
+    "f1": 0.8571428571428571,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 4,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q92",
+    "method": "calibrated_astar",
+    "kind": "E",
+    "query": "dampness drying",
+    "gold": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "燥湿",
+    "entity": "燥湿",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q94",
+    "method": "calibrated_astar",
+    "kind": "E",
+    "query": "warming middle",
+    "gold": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "温中",
+    "entity": "温中",
+    "pred": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 4,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q95",
+    "method": "calibrated_astar",
+    "kind": "E",
+    "query": "transforming dampness",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "化湿",
+    "entity": "化湿",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 14,
+    "injected": false
+  },
+  {
+    "id": "Q96",
+    "method": "calibrated_astar",
+    "kind": "E",
+    "query": "yin nourishing",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "养阴",
+    "entity": "养阴",
+    "pred": [
+      "肝气犯胃证",
+      "胃阴不足证"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q97",
+    "method": "calibrated_astar",
+    "kind": "E",
+    "query": "middle harmonization",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "和中",
+    "entity": "和中",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 15,
+    "injected": false
+  },
+  {
+    "id": "Q02",
+    "method": "rule_chain",
+    "kind": "A",
+    "query": "liver qi affecting stomach",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "肝气犯胃证",
+    "entity": "肝气犯胃证",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q03",
+    "method": "rule_chain",
+    "kind": "A",
+    "query": "stomach blood stasis",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "瘀血停胃证",
+    "entity": "瘀血停胃证",
+    "pred": [
+      "失笑散合丹参饮"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q06",
+    "method": "rule_chain",
+    "kind": "A",
+    "query": "spleen qi weakness",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "脾气虚证",
+    "entity": "脾气虚证",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q07",
+    "method": "rule_chain",
+    "kind": "A",
+    "query": "stomach food stagnation",
+    "gold": [
+      "保和丸"
+    ],
+    "entity_gold": "食滞胃脘证",
+    "entity": "食滞胃脘证",
+    "pred": [
+      "保和丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q10",
+    "method": "rule_chain",
+    "kind": "A",
+    "query": "cold invasion of stomach",
+    "gold": [
+      "良附丸"
+    ],
+    "entity_gold": "寒邪客胃证",
+    "entity": "寒邪客胃证",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q13",
+    "method": "rule_chain",
+    "kind": "B",
+    "query": "greasy white coating",
+    "gold": [
+      "散寒化湿"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [
+      "散寒化湿"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q19",
+    "method": "rule_chain",
+    "kind": "B",
+    "query": "cold stomach pain",
+    "gold": [
+      "温中健脾"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [
+      "温胃散寒"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q20",
+    "method": "rule_chain",
+    "kind": "B",
+    "query": "easily irritable",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "清肝泻胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q21",
+    "method": "rule_chain",
+    "kind": "B",
+    "query": "repeated sighing",
+    "gold": [
+      "疏肝和胃"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "疏肝和胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q25",
+    "method": "rule_chain",
+    "kind": "B",
+    "query": "dry retching hiccups",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [
+      "养阴益胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q26",
+    "method": "rule_chain",
+    "kind": "B",
+    "query": "incomplete evacuation",
+    "gold": [
+      "清热化湿"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [
+      "清热化湿"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q27",
+    "method": "rule_chain",
+    "kind": "B",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "化瘀通络"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "化瘀通络"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q28",
+    "method": "rule_chain",
+    "kind": "B",
+    "query": "bitter mouth taste",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "清肝泻胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q29",
+    "method": "rule_chain",
+    "kind": "B",
+    "query": "tiredness fatigue",
+    "gold": [
+      "健脾益气"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [
+      "健脾益气"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q30",
+    "method": "rule_chain",
+    "kind": "B",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "养阴益胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q36",
+    "method": "rule_chain",
+    "kind": "C",
+    "query": "easily irritable",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "化肝煎"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q37",
+    "method": "rule_chain",
+    "kind": "C",
+    "query": "cold stomach pain",
+    "gold": [
+      "理中丸"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q38",
+    "method": "rule_chain",
+    "kind": "C",
+    "query": "greasy white coating",
+    "gold": [
+      "胃苓汤"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [
+      "胃苓汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q40",
+    "method": "rule_chain",
+    "kind": "C",
+    "query": "incomplete evacuation",
+    "gold": [
+      "半夏泻心汤"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [
+      "半夏泻心汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q41",
+    "method": "rule_chain",
+    "kind": "C",
+    "query": "tiredness fatigue",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q46",
+    "method": "rule_chain",
+    "kind": "C",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q48",
+    "method": "rule_chain",
+    "kind": "C",
+    "query": "bitter mouth taste",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "化肝煎"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q49",
+    "method": "rule_chain",
+    "kind": "C",
+    "query": "repeated sighing",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q51",
+    "method": "rule_chain",
+    "kind": "C",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "失笑散合丹参饮"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q53",
+    "method": "rule_chain",
+    "kind": "C",
+    "query": "dry retching hiccups",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q55",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "dry ginger root",
+    "gold": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "干姜",
+    "entity": "干姜",
+    "pred": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 2,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 7,
+    "injected": false
+  },
+  {
+    "id": "Q58",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "flying squirrel excrement",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "五灵脂",
+    "entity": "五灵脂",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q61",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "adenophora",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "沙参",
+    "entity": "沙参",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q62",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "medicated fermented leaven",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "神曲",
+    "entity": "神曲",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q64",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "tangerine peel",
+    "gold": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "陈皮",
+    "entity": "陈皮",
+    "pred": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 4,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 13,
+    "injected": false
+  },
+  {
+    "id": "Q66",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "alisma root",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证"
+    ],
+    "entity_gold": "泽泻",
+    "entity": "泽泻",
+    "pred": [
+      "寒湿困脾证",
+      "肝胃郁热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 2,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 7,
+    "injected": true
+  },
+  {
+    "id": "Q69",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "fritillary bulb",
+    "gold": [
+      "肝胃郁热证"
+    ],
+    "entity_gold": "浙贝母",
+    "entity": "浙贝母",
+    "pred": [
+      "肝胃郁热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q73",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "jujube",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "大枣",
+    "entity": "大枣",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q74",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "coptis root",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄连",
+    "entity": "黄连",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q76",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "forsythia",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "连翘",
+    "entity": "连翘",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q77",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "bupleurum",
+    "gold": [
+      "肝气犯胃证"
+    ],
+    "entity_gold": "柴胡",
+    "entity": "柴胡",
+    "pred": [
+      "肝气犯胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q81",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "scutellaria",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄芩",
+    "entity": "黄芩",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q82",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "sugar crystal",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "冰糖",
+    "entity": "冰糖",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q84",
+    "method": "rule_chain",
+    "kind": "D",
+    "query": "hawthorn",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "山楂",
+    "entity": "山楂",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q85",
+    "method": "rule_chain",
+    "kind": "E",
+    "query": "remove dampness",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证",
+      "脾气虚证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "利湿",
+    "entity": "燥湿",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "exact": 0,
+    "f1": 0.5714285714285714,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 16,
+    "injected": false
+  },
+  {
+    "id": "Q87",
+    "method": "rule_chain",
+    "kind": "E",
+    "query": "spleen strengthening",
+    "gold": [
+      "寒湿困脾证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "健脾",
+    "entity": "健脾",
+    "pred": [
+      "寒湿困脾证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 11,
+    "injected": true
+  },
+  {
+    "id": "Q92",
+    "method": "rule_chain",
+    "kind": "E",
+    "query": "dampness drying",
+    "gold": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "燥湿",
+    "entity": "燥湿",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 16,
+    "injected": false
+  },
+  {
+    "id": "Q94",
+    "method": "rule_chain",
+    "kind": "E",
+    "query": "warming middle",
+    "gold": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "温中",
+    "entity": "温中",
+    "pred": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 4,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 16,
+    "injected": false
+  },
+  {
+    "id": "Q95",
+    "method": "rule_chain",
+    "kind": "E",
+    "query": "transforming dampness",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "化湿",
+    "entity": "化湿",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 5,
+    "injected": false
+  },
+  {
+    "id": "Q96",
+    "method": "rule_chain",
+    "kind": "E",
+    "query": "yin nourishing",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "养阴",
+    "entity": "养阴",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 17,
+    "injected": true
+  },
+  {
+    "id": "Q97",
+    "method": "rule_chain",
+    "kind": "E",
+    "query": "middle harmonization",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "和中",
+    "entity": "和中",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 5,
+    "injected": false
+  },
+  {
+    "id": "Q02",
+    "method": "without_calibration",
+    "kind": "A",
+    "query": "liver qi affecting stomach",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "肝气犯胃证",
+    "entity": "肝气犯胃证",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q03",
+    "method": "without_calibration",
+    "kind": "A",
+    "query": "stomach blood stasis",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "瘀血停胃证",
+    "entity": "瘀血停胃证",
+    "pred": [
+      "失笑散合丹参饮"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q06",
+    "method": "without_calibration",
+    "kind": "A",
+    "query": "spleen qi weakness",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "脾气虚证",
+    "entity": "脾气虚证",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q07",
+    "method": "without_calibration",
+    "kind": "A",
+    "query": "stomach food stagnation",
+    "gold": [
+      "保和丸"
+    ],
+    "entity_gold": "食滞胃脘证",
+    "entity": "食滞胃脘证",
+    "pred": [
+      "保和丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q10",
+    "method": "without_calibration",
+    "kind": "A",
+    "query": "cold invasion of stomach",
+    "gold": [
+      "良附丸"
+    ],
+    "entity_gold": "寒邪客胃证",
+    "entity": "寒邪客胃证",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q13",
+    "method": "without_calibration",
+    "kind": "B",
+    "query": "greasy white coating",
+    "gold": [
+      "散寒化湿"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [
+      "散寒化湿"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q19",
+    "method": "without_calibration",
+    "kind": "B",
+    "query": "cold stomach pain",
+    "gold": [
+      "温中健脾"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [
+      "温胃散寒"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q20",
+    "method": "without_calibration",
+    "kind": "B",
+    "query": "easily irritable",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "清肝泻胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q21",
+    "method": "without_calibration",
+    "kind": "B",
+    "query": "repeated sighing",
+    "gold": [
+      "疏肝和胃"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "疏肝和胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q25",
+    "method": "without_calibration",
+    "kind": "B",
+    "query": "dry retching hiccups",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [
+      "养阴益胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q26",
+    "method": "without_calibration",
+    "kind": "B",
+    "query": "incomplete evacuation",
+    "gold": [
+      "清热化湿"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [
+      "清热化湿"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q27",
+    "method": "without_calibration",
+    "kind": "B",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "化瘀通络"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "化瘀通络"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q28",
+    "method": "without_calibration",
+    "kind": "B",
+    "query": "bitter mouth taste",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "清肝泻胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q29",
+    "method": "without_calibration",
+    "kind": "B",
+    "query": "tiredness fatigue",
+    "gold": [
+      "健脾益气"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [
+      "健脾益气"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q30",
+    "method": "without_calibration",
+    "kind": "B",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "养阴益胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q36",
+    "method": "without_calibration",
+    "kind": "C",
+    "query": "easily irritable",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "化肝煎"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q37",
+    "method": "without_calibration",
+    "kind": "C",
+    "query": "cold stomach pain",
+    "gold": [
+      "理中丸"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q38",
+    "method": "without_calibration",
+    "kind": "C",
+    "query": "greasy white coating",
+    "gold": [
+      "胃苓汤"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [
+      "胃苓汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q40",
+    "method": "without_calibration",
+    "kind": "C",
+    "query": "incomplete evacuation",
+    "gold": [
+      "半夏泻心汤"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [
+      "半夏泻心汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q41",
+    "method": "without_calibration",
+    "kind": "C",
+    "query": "tiredness fatigue",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q46",
+    "method": "without_calibration",
+    "kind": "C",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q48",
+    "method": "without_calibration",
+    "kind": "C",
+    "query": "bitter mouth taste",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "化肝煎"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q49",
+    "method": "without_calibration",
+    "kind": "C",
+    "query": "repeated sighing",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q51",
+    "method": "without_calibration",
+    "kind": "C",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "失笑散合丹参饮"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q53",
+    "method": "without_calibration",
+    "kind": "C",
+    "query": "dry retching hiccups",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q55",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "dry ginger root",
+    "gold": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "干姜",
+    "entity": "干姜",
+    "pred": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 2,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 7,
+    "injected": false
+  },
+  {
+    "id": "Q58",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "flying squirrel excrement",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "五灵脂",
+    "entity": "五灵脂",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q61",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "adenophora",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "沙参",
+    "entity": "沙参",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q62",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "medicated fermented leaven",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "神曲",
+    "entity": "神曲",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q64",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "tangerine peel",
+    "gold": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "陈皮",
+    "entity": "陈皮",
+    "pred": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 4,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 13,
+    "injected": false
+  },
+  {
+    "id": "Q66",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "alisma root",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证"
+    ],
+    "entity_gold": "泽泻",
+    "entity": "泽泻",
+    "pred": [
+      "寒湿困脾证",
+      "肝胃郁热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 2,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 7,
+    "injected": true
+  },
+  {
+    "id": "Q69",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "fritillary bulb",
+    "gold": [
+      "肝胃郁热证"
+    ],
+    "entity_gold": "浙贝母",
+    "entity": "浙贝母",
+    "pred": [
+      "肝胃郁热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q73",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "jujube",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "大枣",
+    "entity": "大枣",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q74",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "coptis root",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄连",
+    "entity": "黄连",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q76",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "forsythia",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "连翘",
+    "entity": "连翘",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q77",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "bupleurum",
+    "gold": [
+      "肝气犯胃证"
+    ],
+    "entity_gold": "柴胡",
+    "entity": "柴胡",
+    "pred": [
+      "肝气犯胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q81",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "scutellaria",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄芩",
+    "entity": "黄芩",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q82",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "sugar crystal",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "冰糖",
+    "entity": "冰糖",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q84",
+    "method": "without_calibration",
+    "kind": "D",
+    "query": "hawthorn",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "山楂",
+    "entity": "山楂",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q85",
+    "method": "without_calibration",
+    "kind": "E",
+    "query": "remove dampness",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证",
+      "脾气虚证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "利湿",
+    "entity": "燥湿",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "exact": 0,
+    "f1": 0.5714285714285714,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 16,
+    "injected": false
+  },
+  {
+    "id": "Q87",
+    "method": "without_calibration",
+    "kind": "E",
+    "query": "spleen strengthening",
+    "gold": [
+      "寒湿困脾证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "健脾",
+    "entity": "健脾",
+    "pred": [
+      "寒湿困脾证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 11,
+    "injected": true
+  },
+  {
+    "id": "Q92",
+    "method": "without_calibration",
+    "kind": "E",
+    "query": "dampness drying",
+    "gold": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "燥湿",
+    "entity": "燥湿",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 16,
+    "injected": false
+  },
+  {
+    "id": "Q94",
+    "method": "without_calibration",
+    "kind": "E",
+    "query": "warming middle",
+    "gold": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "温中",
+    "entity": "温中",
+    "pred": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 4,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 16,
+    "injected": false
+  },
+  {
+    "id": "Q95",
+    "method": "without_calibration",
+    "kind": "E",
+    "query": "transforming dampness",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "化湿",
+    "entity": "化湿",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 5,
+    "injected": false
+  },
+  {
+    "id": "Q96",
+    "method": "without_calibration",
+    "kind": "E",
+    "query": "yin nourishing",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "养阴",
+    "entity": "养阴",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 17,
+    "injected": true
+  },
+  {
+    "id": "Q97",
+    "method": "without_calibration",
+    "kind": "E",
+    "query": "middle harmonization",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "和中",
+    "entity": "和中",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 5,
+    "injected": false
+  },
+  {
+    "id": "Q02",
+    "method": "without_rules",
+    "kind": "A",
+    "query": "liver qi affecting stomach",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "肝气犯胃证",
+    "entity": "肝气犯胃证",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q03",
+    "method": "without_rules",
+    "kind": "A",
+    "query": "stomach blood stasis",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "瘀血停胃证",
+    "entity": "瘀血停胃证",
+    "pred": [
+      "失笑散合丹参饮"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q06",
+    "method": "without_rules",
+    "kind": "A",
+    "query": "spleen qi weakness",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "脾气虚证",
+    "entity": "脾气虚证",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q07",
+    "method": "without_rules",
+    "kind": "A",
+    "query": "stomach food stagnation",
+    "gold": [
+      "保和丸"
+    ],
+    "entity_gold": "食滞胃脘证",
+    "entity": "食滞胃脘证",
+    "pred": [
+      "保和丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q10",
+    "method": "without_rules",
+    "kind": "A",
+    "query": "cold invasion of stomach",
+    "gold": [
+      "良附丸"
+    ],
+    "entity_gold": "寒邪客胃证",
+    "entity": "寒邪客胃证",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q13",
+    "method": "without_rules",
+    "kind": "B",
+    "query": "greasy white coating",
+    "gold": [
+      "散寒化湿"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [
+      "散寒化湿"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q19",
+    "method": "without_rules",
+    "kind": "B",
+    "query": "cold stomach pain",
+    "gold": [
+      "温中健脾"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [
+      "温胃散寒"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q20",
+    "method": "without_rules",
+    "kind": "B",
+    "query": "easily irritable",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "清肝泻胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q21",
+    "method": "without_rules",
+    "kind": "B",
+    "query": "repeated sighing",
+    "gold": [
+      "疏肝和胃"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "疏肝和胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q25",
+    "method": "without_rules",
+    "kind": "B",
+    "query": "dry retching hiccups",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [
+      "养阴益胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q26",
+    "method": "without_rules",
+    "kind": "B",
+    "query": "incomplete evacuation",
+    "gold": [
+      "清热化湿"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [
+      "清热化湿"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q27",
+    "method": "without_rules",
+    "kind": "B",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "化瘀通络"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "化瘀通络"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q28",
+    "method": "without_rules",
+    "kind": "B",
+    "query": "bitter mouth taste",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "清肝泻胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q29",
+    "method": "without_rules",
+    "kind": "B",
+    "query": "tiredness fatigue",
+    "gold": [
+      "健脾益气"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [
+      "健脾益气"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q30",
+    "method": "without_rules",
+    "kind": "B",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "养阴益胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q36",
+    "method": "without_rules",
+    "kind": "C",
+    "query": "easily irritable",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "化肝煎"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q37",
+    "method": "without_rules",
+    "kind": "C",
+    "query": "cold stomach pain",
+    "gold": [
+      "理中丸"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q38",
+    "method": "without_rules",
+    "kind": "C",
+    "query": "greasy white coating",
+    "gold": [
+      "胃苓汤"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [
+      "胃苓汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q40",
+    "method": "without_rules",
+    "kind": "C",
+    "query": "incomplete evacuation",
+    "gold": [
+      "半夏泻心汤"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [
+      "半夏泻心汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q41",
+    "method": "without_rules",
+    "kind": "C",
+    "query": "tiredness fatigue",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q46",
+    "method": "without_rules",
+    "kind": "C",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q48",
+    "method": "without_rules",
+    "kind": "C",
+    "query": "bitter mouth taste",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "化肝煎"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q49",
+    "method": "without_rules",
+    "kind": "C",
+    "query": "repeated sighing",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q51",
+    "method": "without_rules",
+    "kind": "C",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "失笑散合丹参饮"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q53",
+    "method": "without_rules",
+    "kind": "C",
+    "query": "dry retching hiccups",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q55",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "dry ginger root",
+    "gold": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "干姜",
+    "entity": "干姜",
+    "pred": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 2,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q58",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "flying squirrel excrement",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "五灵脂",
+    "entity": "五灵脂",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q61",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "adenophora",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "沙参",
+    "entity": "沙参",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q62",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "medicated fermented leaven",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "神曲",
+    "entity": "神曲",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q64",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "tangerine peel",
+    "gold": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "陈皮",
+    "entity": "陈皮",
+    "pred": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 4,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q66",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "alisma root",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证"
+    ],
+    "entity_gold": "泽泻",
+    "entity": "泽泻",
+    "pred": [
+      "寒湿困脾证",
+      "肝胃郁热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 2,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q69",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "fritillary bulb",
+    "gold": [
+      "肝胃郁热证"
+    ],
+    "entity_gold": "浙贝母",
+    "entity": "浙贝母",
+    "pred": [
+      "肝胃郁热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q73",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "jujube",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "大枣",
+    "entity": "大枣",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q74",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "coptis root",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄连",
+    "entity": "黄连",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q76",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "forsythia",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "连翘",
+    "entity": "连翘",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q77",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "bupleurum",
+    "gold": [
+      "肝气犯胃证"
+    ],
+    "entity_gold": "柴胡",
+    "entity": "柴胡",
+    "pred": [
+      "肝气犯胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q81",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "scutellaria",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄芩",
+    "entity": "黄芩",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q82",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "sugar crystal",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "冰糖",
+    "entity": "冰糖",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 15,
+    "injected": false
+  },
+  {
+    "id": "Q84",
+    "method": "without_rules",
+    "kind": "D",
+    "query": "hawthorn",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "山楂",
+    "entity": "山楂",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q85",
+    "method": "without_rules",
+    "kind": "E",
+    "query": "remove dampness",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证",
+      "脾气虚证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "利湿",
+    "entity": "燥湿",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "exact": 0,
+    "f1": 0.5714285714285714,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q87",
+    "method": "without_rules",
+    "kind": "E",
+    "query": "spleen strengthening",
+    "gold": [
+      "寒湿困脾证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "健脾",
+    "entity": "健脾",
+    "pred": [
+      "寒湿困脾证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q92",
+    "method": "without_rules",
+    "kind": "E",
+    "query": "dampness drying",
+    "gold": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "燥湿",
+    "entity": "燥湿",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q94",
+    "method": "without_rules",
+    "kind": "E",
+    "query": "warming middle",
+    "gold": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "温中",
+    "entity": "温中",
+    "pred": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 4,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": false
+  },
+  {
+    "id": "Q95",
+    "method": "without_rules",
+    "kind": "E",
+    "query": "transforming dampness",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "化湿",
+    "entity": "化湿",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 14,
+    "injected": false
+  },
+  {
+    "id": "Q96",
+    "method": "without_rules",
+    "kind": "E",
+    "query": "yin nourishing",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "养阴",
+    "entity": "养阴",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 18,
+    "injected": true
+  },
+  {
+    "id": "Q97",
+    "method": "without_rules",
+    "kind": "E",
+    "query": "middle harmonization",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "和中",
+    "entity": "和中",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 15,
+    "injected": false
+  },
+  {
+    "id": "Q02",
+    "method": "without_verify",
+    "kind": "A",
+    "query": "liver qi affecting stomach",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "肝气犯胃证",
+    "entity": "肝气犯胃证",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q03",
+    "method": "without_verify",
+    "kind": "A",
+    "query": "stomach blood stasis",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "瘀血停胃证",
+    "entity": "瘀血停胃证",
+    "pred": [
+      "失笑散合丹参饮",
+      "柴胡疏肝散"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q06",
+    "method": "without_verify",
+    "kind": "A",
+    "query": "spleen qi weakness",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "脾气虚证",
+    "entity": "脾气虚证",
+    "pred": [
+      "四君子汤",
+      "良附丸"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q07",
+    "method": "without_verify",
+    "kind": "A",
+    "query": "stomach food stagnation",
+    "gold": [
+      "保和丸"
+    ],
+    "entity_gold": "食滞胃脘证",
+    "entity": "食滞胃脘证",
+    "pred": [
+      "保和丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q10",
+    "method": "without_verify",
+    "kind": "A",
+    "query": "cold invasion of stomach",
+    "gold": [
+      "良附丸"
+    ],
+    "entity_gold": "寒邪客胃证",
+    "entity": "寒邪客胃证",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q13",
+    "method": "without_verify",
+    "kind": "B",
+    "query": "greasy white coating",
+    "gold": [
+      "散寒化湿"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [
+      "散寒化湿"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q19",
+    "method": "without_verify",
+    "kind": "B",
+    "query": "cold stomach pain",
+    "gold": [
+      "温中健脾"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [
+      "温胃散寒"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q20",
+    "method": "without_verify",
+    "kind": "B",
+    "query": "easily irritable",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "清肝泻胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q21",
+    "method": "without_verify",
+    "kind": "B",
+    "query": "repeated sighing",
+    "gold": [
+      "疏肝和胃"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "温中健脾",
+      "疏肝和胃"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q25",
+    "method": "without_verify",
+    "kind": "B",
+    "query": "dry retching hiccups",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [
+      "养阴益胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q26",
+    "method": "without_verify",
+    "kind": "B",
+    "query": "incomplete evacuation",
+    "gold": [
+      "清热化湿"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [
+      "清热化湿"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q27",
+    "method": "without_verify",
+    "kind": "B",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "化瘀通络"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "健脾益气",
+      "化瘀通络"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q28",
+    "method": "without_verify",
+    "kind": "B",
+    "query": "bitter mouth taste",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "清肝泻胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q29",
+    "method": "without_verify",
+    "kind": "B",
+    "query": "tiredness fatigue",
+    "gold": [
+      "健脾益气"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [
+      "健脾益气"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q30",
+    "method": "without_verify",
+    "kind": "B",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "养阴益胃",
+      "化瘀通络"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q36",
+    "method": "without_verify",
+    "kind": "C",
+    "query": "easily irritable",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "化肝煎",
+      "失笑散合丹参饮"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q37",
+    "method": "without_verify",
+    "kind": "C",
+    "query": "cold stomach pain",
+    "gold": [
+      "理中丸"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q38",
+    "method": "without_verify",
+    "kind": "C",
+    "query": "greasy white coating",
+    "gold": [
+      "胃苓汤"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [
+      "胃苓汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q40",
+    "method": "without_verify",
+    "kind": "C",
+    "query": "incomplete evacuation",
+    "gold": [
+      "半夏泻心汤"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [
+      "半夏泻心汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q41",
+    "method": "without_verify",
+    "kind": "C",
+    "query": "tiredness fatigue",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q46",
+    "method": "without_verify",
+    "kind": "C",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q48",
+    "method": "without_verify",
+    "kind": "C",
+    "query": "bitter mouth taste",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "化肝煎",
+      "失笑散合丹参饮"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q49",
+    "method": "without_verify",
+    "kind": "C",
+    "query": "repeated sighing",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q51",
+    "method": "without_verify",
+    "kind": "C",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "失笑散合丹参饮",
+      "胃苓汤"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q53",
+    "method": "without_verify",
+    "kind": "C",
+    "query": "dry retching hiccups",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q55",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "dry ginger root",
+    "gold": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "干姜",
+    "entity": "干姜",
+    "pred": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 2,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 7,
+    "injected": false
+  },
+  {
+    "id": "Q58",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "flying squirrel excrement",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "五灵脂",
+    "entity": "五灵脂",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q61",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "adenophora",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "沙参",
+    "entity": "沙参",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q62",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "medicated fermented leaven",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "神曲",
+    "entity": "神曲",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q64",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "tangerine peel",
+    "gold": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "陈皮",
+    "entity": "陈皮",
+    "pred": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 4,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 13,
+    "injected": false
+  },
+  {
+    "id": "Q66",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "alisma root",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证"
+    ],
+    "entity_gold": "泽泻",
+    "entity": "泽泻",
+    "pred": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证"
+    ],
+    "exact": 0,
+    "f1": 0.8,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 3,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 7,
+    "injected": true
+  },
+  {
+    "id": "Q69",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "fritillary bulb",
+    "gold": [
+      "肝胃郁热证"
+    ],
+    "entity_gold": "浙贝母",
+    "entity": "浙贝母",
+    "pred": [
+      "肝气犯胃证",
+      "肝胃郁热证"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q73",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "jujube",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "大枣",
+    "entity": "大枣",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q74",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "coptis root",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄连",
+    "entity": "黄连",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q76",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "forsythia",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "连翘",
+    "entity": "连翘",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q77",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "bupleurum",
+    "gold": [
+      "肝气犯胃证"
+    ],
+    "entity_gold": "柴胡",
+    "entity": "柴胡",
+    "pred": [
+      "肝气犯胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q81",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "scutellaria",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄芩",
+    "entity": "黄芩",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q82",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "sugar crystal",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "冰糖",
+    "entity": "冰糖",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q84",
+    "method": "without_verify",
+    "kind": "D",
+    "query": "hawthorn",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "山楂",
+    "entity": "山楂",
+    "pred": [
+      "寒湿困脾证",
+      "食滞胃脘证"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q85",
+    "method": "without_verify",
+    "kind": "E",
+    "query": "remove dampness",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证",
+      "脾气虚证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "利湿",
+    "entity": "燥湿",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "exact": 0,
+    "f1": 0.5714285714285714,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 16,
+    "injected": false
+  },
+  {
+    "id": "Q87",
+    "method": "without_verify",
+    "kind": "E",
+    "query": "spleen strengthening",
+    "gold": [
+      "寒湿困脾证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "健脾",
+    "entity": "健脾",
+    "pred": [
+      "寒湿困脾证",
+      "胃阴不足证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "exact": 0,
+    "f1": 0.8571428571428571,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 4,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 11,
+    "injected": true
+  },
+  {
+    "id": "Q92",
+    "method": "without_verify",
+    "kind": "E",
+    "query": "dampness drying",
+    "gold": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "燥湿",
+    "entity": "燥湿",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 16,
+    "injected": false
+  },
+  {
+    "id": "Q94",
+    "method": "without_verify",
+    "kind": "E",
+    "query": "warming middle",
+    "gold": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "温中",
+    "entity": "温中",
+    "pred": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 4,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 16,
+    "injected": false
+  },
+  {
+    "id": "Q95",
+    "method": "without_verify",
+    "kind": "E",
+    "query": "transforming dampness",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "化湿",
+    "entity": "化湿",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 5,
+    "injected": false
+  },
+  {
+    "id": "Q96",
+    "method": "without_verify",
+    "kind": "E",
+    "query": "yin nourishing",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "养阴",
+    "entity": "养阴",
+    "pred": [
+      "肝气犯胃证",
+      "胃阴不足证"
+    ],
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 2,
+    "unsupported": 1,
+    "coverage": 1,
+    "expanded": 17,
+    "injected": true
+  },
+  {
+    "id": "Q97",
+    "method": "without_verify",
+    "kind": "E",
+    "query": "middle harmonization",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "和中",
+    "entity": "和中",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 5,
+    "injected": false
+  },
+  {
+    "id": "Q02",
+    "method": "full",
+    "kind": "A",
+    "query": "liver qi affecting stomach",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "肝气犯胃证",
+    "entity": "肝气犯胃证",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q03",
+    "method": "full",
+    "kind": "A",
+    "query": "stomach blood stasis",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "瘀血停胃证",
+    "entity": "瘀血停胃证",
+    "pred": [
+      "失笑散合丹参饮"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q06",
+    "method": "full",
+    "kind": "A",
+    "query": "spleen qi weakness",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "脾气虚证",
+    "entity": "脾气虚证",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q07",
+    "method": "full",
+    "kind": "A",
+    "query": "stomach food stagnation",
+    "gold": [
+      "保和丸"
+    ],
+    "entity_gold": "食滞胃脘证",
+    "entity": "食滞胃脘证",
+    "pred": [
+      "保和丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q10",
+    "method": "full",
+    "kind": "A",
+    "query": "cold invasion of stomach",
+    "gold": [
+      "良附丸"
+    ],
+    "entity_gold": "寒邪客胃证",
+    "entity": "寒邪客胃证",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q13",
+    "method": "full",
+    "kind": "B",
+    "query": "greasy white coating",
+    "gold": [
+      "散寒化湿"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [
+      "散寒化湿"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q19",
+    "method": "full",
+    "kind": "B",
+    "query": "cold stomach pain",
+    "gold": [
+      "温中健脾"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [
+      "温胃散寒"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q20",
+    "method": "full",
+    "kind": "B",
+    "query": "easily irritable",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "清肝泻胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q21",
+    "method": "full",
+    "kind": "B",
+    "query": "repeated sighing",
+    "gold": [
+      "疏肝和胃"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "疏肝和胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q25",
+    "method": "full",
+    "kind": "B",
+    "query": "dry retching hiccups",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [
+      "养阴益胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q26",
+    "method": "full",
+    "kind": "B",
+    "query": "incomplete evacuation",
+    "gold": [
+      "清热化湿"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [
+      "清热化湿"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q27",
+    "method": "full",
+    "kind": "B",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "化瘀通络"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "化瘀通络"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q28",
+    "method": "full",
+    "kind": "B",
+    "query": "bitter mouth taste",
+    "gold": [
+      "清肝泻胃"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "清肝泻胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q29",
+    "method": "full",
+    "kind": "B",
+    "query": "tiredness fatigue",
+    "gold": [
+      "健脾益气"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [
+      "健脾益气"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": false
+  },
+  {
+    "id": "Q30",
+    "method": "full",
+    "kind": "B",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "养阴益胃"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "养阴益胃"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 3,
+    "injected": true
+  },
+  {
+    "id": "Q36",
+    "method": "full",
+    "kind": "C",
+    "query": "easily irritable",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "烦躁易怒",
+    "entity": "烦躁易怒",
+    "pred": [
+      "化肝煎"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q37",
+    "method": "full",
+    "kind": "C",
+    "query": "cold stomach pain",
+    "gold": [
+      "理中丸"
+    ],
+    "entity_gold": "胃脘冷痛",
+    "entity": "胃痛暴作",
+    "pred": [
+      "良附丸"
+    ],
+    "exact": 0,
+    "f1": 0.0,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q38",
+    "method": "full",
+    "kind": "C",
+    "query": "greasy white coating",
+    "gold": [
+      "胃苓汤"
+    ],
+    "entity_gold": "苔白腻",
+    "entity": "苔白腻",
+    "pred": [
+      "胃苓汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q40",
+    "method": "full",
+    "kind": "C",
+    "query": "incomplete evacuation",
+    "gold": [
+      "半夏泻心汤"
+    ],
+    "entity_gold": "大便不爽",
+    "entity": "大便不爽",
+    "pred": [
+      "半夏泻心汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q41",
+    "method": "full",
+    "kind": "C",
+    "query": "tiredness fatigue",
+    "gold": [
+      "四君子汤"
+    ],
+    "entity_gold": "乏力倦怠",
+    "entity": "乏力倦怠",
+    "pred": [
+      "四君子汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q46",
+    "method": "full",
+    "kind": "C",
+    "query": "mouth tongue dryness",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "口干舌燥",
+    "entity": "口干舌燥",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q48",
+    "method": "full",
+    "kind": "C",
+    "query": "bitter mouth taste",
+    "gold": [
+      "化肝煎"
+    ],
+    "entity_gold": "口苦",
+    "entity": "口苦",
+    "pred": [
+      "化肝煎"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q49",
+    "method": "full",
+    "kind": "C",
+    "query": "repeated sighing",
+    "gold": [
+      "柴胡疏肝散"
+    ],
+    "entity_gold": "善太息",
+    "entity": "善太息",
+    "pred": [
+      "柴胡疏肝散"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q51",
+    "method": "full",
+    "kind": "C",
+    "query": "nighttime pain worsening",
+    "gold": [
+      "失笑散合丹参饮"
+    ],
+    "entity_gold": "夜间痛甚",
+    "entity": "夜间痛甚",
+    "pred": [
+      "失笑散合丹参饮"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q53",
+    "method": "full",
+    "kind": "C",
+    "query": "dry retching hiccups",
+    "gold": [
+      "益胃汤"
+    ],
+    "entity_gold": "干呕呃逆",
+    "entity": "干呕呃逆",
+    "pred": [
+      "益胃汤"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q55",
+    "method": "full",
+    "kind": "D",
+    "query": "dry ginger root",
+    "gold": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "干姜",
+    "entity": "干姜",
+    "pred": [
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 2,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 7,
+    "injected": false
+  },
+  {
+    "id": "Q58",
+    "method": "full",
+    "kind": "D",
+    "query": "flying squirrel excrement",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "五灵脂",
+    "entity": "五灵脂",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q61",
+    "method": "full",
+    "kind": "D",
+    "query": "adenophora",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "沙参",
+    "entity": "沙参",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q62",
+    "method": "full",
+    "kind": "D",
+    "query": "medicated fermented leaven",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "神曲",
+    "entity": "神曲",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q64",
+    "method": "full",
+    "kind": "D",
+    "query": "tangerine peel",
+    "gold": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "陈皮",
+    "entity": "陈皮",
+    "pred": [
+      "寒湿困脾证",
+      "肝气犯胃证",
+      "肝胃郁热证",
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 4,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 13,
+    "injected": false
+  },
+  {
+    "id": "Q66",
+    "method": "full",
+    "kind": "D",
+    "query": "alisma root",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证"
+    ],
+    "entity_gold": "泽泻",
+    "entity": "泽泻",
+    "pred": [
+      "寒湿困脾证",
+      "肝胃郁热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 2,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 7,
+    "injected": true
+  },
+  {
+    "id": "Q69",
+    "method": "full",
+    "kind": "D",
+    "query": "fritillary bulb",
+    "gold": [
+      "肝胃郁热证"
+    ],
+    "entity_gold": "浙贝母",
+    "entity": "浙贝母",
+    "pred": [
+      "肝胃郁热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q73",
+    "method": "full",
+    "kind": "D",
+    "query": "jujube",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "大枣",
+    "entity": "大枣",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q74",
+    "method": "full",
+    "kind": "D",
+    "query": "coptis root",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄连",
+    "entity": "黄连",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q76",
+    "method": "full",
+    "kind": "D",
+    "query": "forsythia",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "连翘",
+    "entity": "连翘",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q77",
+    "method": "full",
+    "kind": "D",
+    "query": "bupleurum",
+    "gold": [
+      "肝气犯胃证"
+    ],
+    "entity_gold": "柴胡",
+    "entity": "柴胡",
+    "pred": [
+      "肝气犯胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q81",
+    "method": "full",
+    "kind": "D",
+    "query": "scutellaria",
+    "gold": [
+      "脾胃湿热证"
+    ],
+    "entity_gold": "黄芩",
+    "entity": "黄芩",
+    "pred": [
+      "脾胃湿热证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q82",
+    "method": "full",
+    "kind": "D",
+    "query": "sugar crystal",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "冰糖",
+    "entity": "冰糖",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": false
+  },
+  {
+    "id": "Q84",
+    "method": "full",
+    "kind": "D",
+    "query": "hawthorn",
+    "gold": [
+      "食滞胃脘证"
+    ],
+    "entity_gold": "山楂",
+    "entity": "山楂",
+    "pred": [
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 4,
+    "injected": true
+  },
+  {
+    "id": "Q85",
+    "method": "full",
+    "kind": "E",
+    "query": "remove dampness",
+    "gold": [
+      "寒湿困脾证",
+      "肝胃郁热证",
+      "脾气虚证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "利湿",
+    "entity": "燥湿",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "exact": 0,
+    "f1": 0.5714285714285714,
+    "r1": 0,
+    "r3": 1,
+    "wrong": 1,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 16,
+    "injected": false
+  },
+  {
+    "id": "Q87",
+    "method": "full",
+    "kind": "E",
+    "query": "spleen strengthening",
+    "gold": [
+      "寒湿困脾证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "健脾",
+    "entity": "健脾",
+    "pred": [
+      "寒湿困脾证",
+      "脾气虚证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 11,
+    "injected": true
+  },
+  {
+    "id": "Q92",
+    "method": "full",
+    "kind": "E",
+    "query": "dampness drying",
+    "gold": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "entity_gold": "燥湿",
+    "entity": "燥湿",
+    "pred": [
+      "寒湿困脾证",
+      "脾胃湿热证",
+      "食滞胃脘证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 3,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 16,
+    "injected": false
+  },
+  {
+    "id": "Q94",
+    "method": "full",
+    "kind": "E",
+    "query": "warming middle",
+    "gold": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "entity_gold": "温中",
+    "entity": "温中",
+    "pred": [
+      "寒湿困脾证",
+      "寒邪客胃证",
+      "脾胃湿热证",
+      "脾胃虚寒证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 4,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 16,
+    "injected": false
+  },
+  {
+    "id": "Q95",
+    "method": "full",
+    "kind": "E",
+    "query": "transforming dampness",
+    "gold": [
+      "瘀血停胃证"
+    ],
+    "entity_gold": "化湿",
+    "entity": "化湿",
+    "pred": [
+      "瘀血停胃证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 5,
+    "injected": false
+  },
+  {
+    "id": "Q96",
+    "method": "full",
+    "kind": "E",
+    "query": "yin nourishing",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "养阴",
+    "entity": "养阴",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 17,
+    "injected": true
+  },
+  {
+    "id": "Q97",
+    "method": "full",
+    "kind": "E",
+    "query": "middle harmonization",
+    "gold": [
+      "胃阴不足证"
+    ],
+    "entity_gold": "和中",
+    "entity": "和中",
+    "pred": [
+      "胃阴不足证"
+    ],
+    "exact": 1,
+    "f1": 1.0,
+    "r1": 1,
+    "r3": 1,
+    "wrong": 0,
+    "claims": 1,
+    "unsupported": 0,
+    "coverage": 1,
+    "expanded": 5,
+    "injected": false
+  }
+]
